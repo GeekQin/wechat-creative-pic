@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="header">
+    <text class="title">🎨 AI创意图生成</text>
+    <text class="subtitle">选择风格 · 描述你的想法 · 生成独特作品</text>
+  </view>
+
+  <!-- 风格选择 -->
+  <view class="style-section">
+    <text class="section-title">🎯 选择生成风格</text>
+    <view class="style-grid">
+      <view class="style-card {{selectedStyle===item.key?'active':''}}"
+            wx:for="{{styles}}" wx:key="key"
+            bindtap="selectStyle" data-style="{{item.key}}">
+        <image src="{{item.example}}" mode="aspectFill" class="style-img"/>
+        <text class="style-label">{{item.label}}</text>
+        <text class="style-desc">{{item.desc}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 生成按钮 -->
+  <view class="action-section">
+    <view class="selected-tip">已选择：{{selectedStyle}}</view>
+    <button class="btn-create" bindtap="goCreate">🚀 开始创作</button>
+    <view class="gallery-link" bindtap="goGallery">
+      🖼️ 我的画廊（已有{{gallery.length}}张作品）
+    </view>
+  </view>
+</view>

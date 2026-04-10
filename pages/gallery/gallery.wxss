@@ -1,0 +1,11 @@
+.page { background: #f5f7fa; min-height: 100vh; padding: 24rpx; }
+.empty { display: flex; flex-direction: column; align-items: center; padding-top: 200rpx; }
+.empty-icon { font-size: 120rpx; }
+.empty-text { font-size: 32rpx; font-weight: bold; color: #333; margin: 24rpx 0 8rpx; }
+.empty-sub { font-size: 26rpx; color: #999; }
+.gallery-grid { columns: 2; column-gap: 16rpx; }
+.gallery-item { break-inside: avoid; background: #fff; border-radius: 16rpx; overflow: hidden; margin-bottom: 16rpx; }
+.gallery-img { width: 100%; display: block; }
+.gallery-info { padding: 12rpx; }
+.gallery-prompt { font-size: 22rpx; color: #333; display: block; margin-bottom: 4rpx; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gallery-meta { font-size: 20rpx; color: #999; }

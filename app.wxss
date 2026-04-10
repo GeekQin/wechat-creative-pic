@@ -1,0 +1,2 @@
+page { background: #f5f7fa; font-family: -apple-system, sans-serif; }
+.container { min-height: 100vh; }

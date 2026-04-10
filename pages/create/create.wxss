@@ -1,0 +1,15 @@
+.page { padding: 32rpx; background: #f5f7fa; min-height: 100vh; }
+.prompt-section { background: #fff; border-radius: 16rpx; padding: 24rpx; margin-bottom: 24rpx; }
+.section-title { font-size: 28rpx; font-weight: bold; color: #333; display: block; margin-bottom: 12rpx; }
+.prompt-input { width: 100%; font-size: 28rpx; line-height: 1.8; background: #fff5f0; border-radius: 12rpx; padding: 16rpx; box-sizing: border-box; min-height: 180rpx; color: #333; }
+.templates { background: #fff; border-radius: 16rpx; padding: 24rpx; margin-bottom: 24rpx; }
+.template-label { font-size: 26rpx; color: #666; display: block; margin-bottom: 12rpx; }
+.template-list { display: flex; flex-direction: column; gap: 12rpx; }
+.template-chip { background: #fff5f0; color: #ff6b35; padding: 16rpx 20rpx; border-radius: 12rpx; font-size: 24rpx; border-left: 4rpx solid #ff6b35; }
+.btn-gen { width: 100%; background: linear-gradient(135deg, #ff6b35, #f2004f); color: #fff; border: none; border-radius: 48rpx; font-size: 32rpx; font-weight: bold; height: 100rpx; line-height: 100rpx; }
+.result-section { text-align: center; }
+.result-img { width: 100%; border-radius: 20rpx; box-shadow: 0 8rpx 32rpx rgba(255,107,53,0.3); margin-bottom: 16rpx; }
+.result-info { background: #fff; border-radius: 12rpx; padding: 16rpx; margin-bottom: 16rpx; }
+.prompt-display { font-size: 26rpx; color: #666; font-style: italic; }
+.btn-save { background: linear-gradient(135deg, #52c41a, #389e0d); color: #fff; border: none; border-radius: 48rpx; font-size: 30rpx; font-weight: bold; height: 96rpx; line-height: 96rpx; }
+.btn-again { background: #fff; color: #ff6b35; border: 2rpx solid #ff6b35; border-radius: 48rpx; font-size: 28rpx; height: 80rpx; line-height: 80rpx; margin-top: 16rpx; }

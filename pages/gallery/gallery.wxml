@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="empty" wx:if="{{items.length===0}}">
+    <text class="empty-icon">🖼️</text>
+    <text class="empty-text">画廊是空的</text>
+    <text class="empty-sub">去创作你的第一张AI作品吧</text>
+  </view>
+  <view class="gallery-grid" wx:else>
+    <view class="gallery-item" wx:for="{{items}}" wx:key="*this">
+      <image src="{{item.url}}" mode="aspectFill" class="gallery-img"/>
+      <view class="gallery-info">
+        <text class="gallery-prompt">{{item.prompt}}</text>
+        <text class="gallery-meta">{{item.style}} · {{item.time}}</text>
+      </view>
+    </view>
+  </view>
+</view>

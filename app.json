@@ -1,0 +1,5 @@
+{
+  "pages": ["pages/index/index","pages/gallery/gallery","pages/create/create"],
+  "window": { "navigationBarBackgroundColor": "#ff6b35","navigationBarTitleText": "AI创意图","navigationBarTextStyle":"white" },
+  "sitemapLocation": "sitemap.json"
+}

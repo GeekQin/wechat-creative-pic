@@ -1,0 +1,34 @@
+<view class="page">
+  <!-- 提示词输入 -->
+  <view class="prompt-section">
+    <text class="section-title">✨ 描述你的创作（英文效果更佳）</text>
+    <textarea class="prompt-input" value="{{prompt}}" bindinput="onPromptInput"
+              placeholder="例如：在樱花树下奔跑的少女，动漫插画风格..." maxlength="500"/>
+  </view>
+
+  <!-- 快捷模板 -->
+  <view class="templates">
+    <text class="template-label">💡 快速模板：</text>
+    <view class="template-list">
+      <view class="template-chip" wx:for="{{templates[style]}}" wx:key="*this"
+            bindtap="applyTemplate" data-t="{{item}}">{{item}}</view>
+    </view>
+  </view>
+
+  <!-- 生成 -->
+  <view class="action" wx:if="{{!resultPath}}">
+    <button class="btn-gen" bindtap="generate" loading="{{loading}}">
+      {{loading ? 'AI正在创作中...' : '🚀 开始生成'}}
+    </button>
+  </view>
+
+  <!-- 结果 -->
+  <view class="result-section" wx:if="{{resultPath}}">
+    <image src="{{resultPath}}" mode="aspectFit" class="result-img"/>
+    <view class="result-info">
+      <text class="prompt-display">"{{prompt}}"</text>
+    </view>
+    <button class="btn-save" bindtap="saveImage">💾 保存到相册</button>
+    <button class="btn-again" bindtap="generate" loading="{{loading}}">🔄 再生成一张</button>
+  </view>
+</view>
